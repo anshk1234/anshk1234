@@ -9,7 +9,7 @@ Learning by building and figuring out interesting stuff.
 - Software developer focused on **Backend**, **Core AI/ML**, **DevOps/Infra**, and **Agent/LLM Research**
 - Currently learning **C++**, **Go**, and **backend services**
 - Currently working on **AI tools** and **agents for web services**
-- Focused on **research** in **LLM/agent reasoning**, **agents for research**, and **cloud agent infra**
+- Focused on **research** into **LLM/agent reasoning**, **agents for research**, and **cloud agent infra**
 - Building my own research lab — **[DataVyn Labs](https://github.com/DataVyn-labs)**
 
     </td>
