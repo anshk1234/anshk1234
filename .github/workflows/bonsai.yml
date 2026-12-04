@@ -1,6 +1,11 @@
 name: bonsai
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/bonsai.yml'
   schedule:
     - cron: '0 3 * * *' # re-grow daily
   workflow_dispatch:
