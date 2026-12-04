@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td valign="top" width="60%">
+    <td valign="middle" width="60%">
 
 ### Hi, I'm Ansh 👋
 
