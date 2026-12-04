@@ -21,7 +21,7 @@ Learning by building and figuring out interesting stuff.
   </tr>
 </table>
 
-<p align="center"><a href="https://ansh-kunwar.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg"><img align="top" src="./assets/link-portfolio-light.svg" width="33%" alt="ansh-kunwar.vercel.app"></picture></a><a href="https://linkedin.com/in/anshkunwar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg"><img align="top" src="./assets/link-linkedin-light.svg" width="33%" alt="linkedin.com/in/anshkunwar"></picture></a><a href="mailto:anshkunwar3009@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg"><img align="top" src="./assets/link-email-light.svg" width="33%" alt="anshkunwar3009@gmail.com"></picture></a></p>
+<p align="center"><a href="https://ansh-kunwar.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg"><img align="top" src="./assets/link-portfolio-light.svg" width="225" alt="ansh-kunwar.vercel.app"></picture></a><a href="https://linkedin.com/in/anshkunwar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg"><img align="top" src="./assets/link-linkedin-light.svg" width="225" alt="linkedin.com/in/anshkunwar"></picture></a><a href="mailto:anshkunwar3009@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg"><img align="top" src="./assets/link-email-light.svg" width="225" alt="anshkunwar3009@gmail.com"></picture></a></p>
 
 <p align="center">
   <i>"The best way to understand a system is to build one from scratch."</i>
